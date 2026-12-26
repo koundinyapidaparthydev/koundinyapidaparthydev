@@ -1,26 +1,44 @@
 # Koundinya Pidaparthy
 
-Software Engineer. Production APIs and full-stack product work.
+**Software Engineer at Anchor Operating System** · Thousand Oaks, CA<br>
+I build web products and AI-assisted developer tools.
 
-Based in **Thousand Oaks, CA**. Currently at **Anchor Operating System**. Previously Hornblower Group and Syscloud.
+[Portfolio](https://kp-portfolio-dev.web.app) · [LinkedIn](https://www.linkedin.com/in/koundinyap) · [Email](mailto:koundinyapdev@gmail.com)
 
-[Portfolio](https://koundinyapidaparthy.com) · [LinkedIn](https://www.linkedin.com/in/koundinyap) · [Email](mailto:koundinyapidaparthy@gmail.com)
+## Projects
 
----
-
-## Featured work
-
-| Project | What it is |
-|--------|------------|
-| **[100x](https://github.com/koundinyapidaparthydev/100x)** | Work delegation with an AI pass, PII firewall, and policy controls before a human picks up the ticket. |
-| **[Codebird](https://github.com/koundinyapidaparthydev/codebird)** | Tool-using code reviewer: sandboxed inspect, findings, and precision/recall evals. |
-| **[Asklytics](https://github.com/koundinyapidaparthydev/Asklytics)** | Analytics Q&A: retrieve the metric, answer from event data, score correctness with golden evals. |
-| **[Retro](https://github.com/koundinyapidaparthydev/Retro)** | Interview notes for DSA, HLD, and LLD. [Live](https://koundinyapidaparthydev.github.io/Retro/) |
-
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hacker-proof-7ba1a.web.app"><img src="assets/hackerproof.jpg" alt="HackerProof home page" width="100%"></a>
+<h3>HackerProof</h3>
+<p>Website evidence review with defensive next steps.</p>
+<p><a href="https://hacker-proof-7ba1a.web.app">Live demo</a> · <a href="https://github.com/koundinyapidaparthydev/hacker-proof-testing">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://kp-100x-demo.web.app"><img src="assets/100x.jpg" alt="100x repository review screen" width="100%"></a>
+<h3>100x</h3>
+<p>Turns a GitHub issue into a reviewable change proposal.</p>
+<p><a href="https://kp-100x-demo.web.app">Live demo</a> · <a href="https://github.com/koundinyapidaparthydev/100x">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://kp-codebird-demo.web.app"><img src="assets/codebird.jpg" alt="Codebird code review findings" width="100%"></a>
+<h3>Codebird</h3>
+<p>Code review and evaluation.</p>
+<p><a href="https://kp-codebird-demo.web.app">Live demo</a> · <a href="https://github.com/koundinyapidaparthydev/codebird">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://kp-asklytics-demo.web.app"><img src="assets/asklytics.jpg" alt="Asklytics query result chart" width="100%"></a>
+<h3>Asklytics</h3>
+<p>Product analytics Q&amp;A that shows the SQL behind each answer.</p>
+<p><a href="https://kp-asklytics-demo.web.app">Live demo</a> · <a href="https://github.com/koundinyapidaparthydev/Asklytics">Code</a></p>
+</td>
+</tr>
+</table>
 
 ## Background
 
-- M.S. Computer Science, Pace University (GPA 3.95, Dean's List, TA for DSA)
-- B.Tech Computer Science, Lovely Professional University
-- Software Engineer at Anchor Operating System; previously Hornblower Group and Syscloud
+- **Before:** Hornblower Group, Syscloud
+- **Education:** M.S. Computer Science, Pace University · B.Tech Computer Science, Lovely Professional University
